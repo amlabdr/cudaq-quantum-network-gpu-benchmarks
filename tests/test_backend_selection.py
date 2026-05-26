@@ -1,4 +1,4 @@
-﻿"""Tests for backend selection and fallback behavior."""
+"""Tests for backend selection and fallback behavior."""
 
 from __future__ import annotations
 

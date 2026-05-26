@@ -1,4 +1,4 @@
-﻿"""Package exports."""
+"""Package exports."""
 
 from .backends import BackendInfo, backend_summary, has_cudaq, select_backend
 from .benchmark import run_and_save_benchmark, run_benchmark

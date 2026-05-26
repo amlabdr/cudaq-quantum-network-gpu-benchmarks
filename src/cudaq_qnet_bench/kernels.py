@@ -1,4 +1,4 @@
-﻿"""Core CUDA-Q kernels for quantum networking primitives."""
+"""Core CUDA-Q kernels for quantum networking primitives."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-﻿"""Backend detection and safe target selection for CUDA-Q execution."""
+"""Backend detection and safe target selection for CUDA-Q execution."""
 
 from __future__ import annotations
 

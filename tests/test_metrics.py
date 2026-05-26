@@ -1,4 +1,4 @@
-﻿"""Tests for metrics helpers."""
+"""Tests for metrics helpers."""
 
 from __future__ import annotations
 

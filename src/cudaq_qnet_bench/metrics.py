@@ -1,4 +1,4 @@
-﻿"""Metrics helpers for benchmark dataframes and CSV output."""
+"""Metrics helpers for benchmark dataframes and CSV output."""
 
 from __future__ import annotations
 

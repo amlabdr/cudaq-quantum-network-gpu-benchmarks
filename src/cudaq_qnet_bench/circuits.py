@@ -1,4 +1,4 @@
-﻿"""Circuit builders and sampling wrappers for benchmark execution."""
+"""Circuit builders and sampling wrappers for benchmark execution."""
 
 from __future__ import annotations
 

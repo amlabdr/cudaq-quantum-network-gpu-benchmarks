@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from cudaq_qnet_bench.qaoa_maxcut import run_qaoa_maxcut_example
 

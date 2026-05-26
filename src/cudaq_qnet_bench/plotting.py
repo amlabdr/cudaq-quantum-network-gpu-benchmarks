@@ -1,4 +1,4 @@
-﻿"""Plot benchmark outputs from CSV files."""
+"""Plot benchmark outputs from CSV files."""
 
 from __future__ import annotations
 

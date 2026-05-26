@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from cudaq_qnet_bench.benchmark import run_and_save_benchmark
 from cudaq_qnet_bench.metrics import summarize_results

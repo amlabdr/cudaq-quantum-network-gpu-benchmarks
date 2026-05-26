@@ -1,4 +1,4 @@
-﻿"""Unit tests for kernel and circuit definitions."""
+"""Unit tests for kernel and circuit definitions."""
 
 from __future__ import annotations
 

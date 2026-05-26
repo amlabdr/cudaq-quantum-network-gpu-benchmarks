@@ -1,4 +1,4 @@
-﻿"""Optional QAOA-style MaxCut example workload.
+"""Optional QAOA-style MaxCut example workload.
 
 This module provides a small, documented optimization benchmark inspired by
 network resource-allocation objectives.

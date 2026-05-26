@@ -1,4 +1,4 @@
-﻿# cudaq-quantum-network-gpu-benchmarks
+# cudaq-quantum-network-gpu-benchmarks
 
 Engineering-grade CUDA-Q benchmark suite for quantum networking circuits and simulation workloads with backend-aware CPU fallback and reproducible reporting.
 

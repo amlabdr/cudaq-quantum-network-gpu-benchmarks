@@ -1,4 +1,4 @@
-﻿"""Benchmark runtime/scalability for CUDA-Q network circuits."""
+"""Benchmark runtime/scalability for CUDA-Q network circuits."""
 
 from __future__ import annotations
 
