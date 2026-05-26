@@ -30,7 +30,10 @@ def plot_runtime_vs_qubits(df: pd.DataFrame, output_path: str | Path) -> Path:
     ax.set_xlabel("Qubits")
     ax.set_ylabel("Runtime (seconds)")
     ax.grid(alpha=0.3)
-    ax.legend(loc="best", fontsize=8)
+    if grouped.empty:
+        ax.text(0.5, 0.5, "No successful benchmark rows to plot.", ha="center", va="center", transform=ax.transAxes)
+    else:
+        ax.legend(loc="best", fontsize=8)
     fig.tight_layout()
     fig.savefig(out, dpi=150)
     plt.close(fig)
@@ -57,7 +60,10 @@ def plot_runtime_vs_shots(df: pd.DataFrame, output_path: str | Path) -> Path:
     ax.set_xlabel("Shots")
     ax.set_ylabel("Runtime (seconds)")
     ax.grid(alpha=0.3)
-    ax.legend(loc="best", fontsize=8)
+    if grouped.empty:
+        ax.text(0.5, 0.5, "No successful benchmark rows to plot.", ha="center", va="center", transform=ax.transAxes)
+    else:
+        ax.legend(loc="best", fontsize=8)
     fig.tight_layout()
     fig.savefig(out, dpi=150)
     plt.close(fig)
